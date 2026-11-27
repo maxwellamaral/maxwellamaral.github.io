@@ -1,15 +1,34 @@
+# Python / uv / Testes
 env/
 .venv/
-.bkp/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+geckodriver.log
+chromedriver.log
+
+# Jekyll / Ruby
 _site/
 .jekyll-cache/
-docs/.jekyll-cache/
-docs/Gemfile.lock
-docs/_site/
-media/
-maxwellamaral.github.io.code-workspace
-data/garantias.xlsx
-docs/.jekyll-metadata
+.jekyll-metadata
 Gemfile.lock
+docs/_site/
+docs/.jekyll-cache/
+docs/.jekyll-metadata
+docs/Gemfile.lock
+
+# Node
 node_modules/
+
+# Editores / IDE / Sistema
 .obsidian/
+maxwellamaral.github.io.code-workspace
+.DS_Store
+Thumbs.db
+
+# Backups e dados locais
+.bkp/
+media/
+data/garantias.xlsx
