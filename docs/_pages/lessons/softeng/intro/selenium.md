@@ -20,18 +20,18 @@ O Selenium é uma ferramenta de automação de testes de software. Ele permite q
 
 ## Instalação
 
-Realize os passos abaixo para instalar o Selenium no Windows:
+Realize os passos abaixo para instalar o Selenium no Windows utilizando o `uv`:
 
-- Para instalar o Selenium, abra o Terminal do Windows ou o Prompt de Comando e digite o comando abaixo:
+- Na pasta do projeto, caso ainda não exista um `pyproject.toml`, inicialize o projeto com `uv init`. Em seguida, adicione o Selenium às dependências (ou execute `uv sync` em um projeto que já possua `pyproject.toml` e `uv.lock`):
 
     ```bash
-    pip install selenium
+    uv add selenium
     ```
 
 - Após o término da instalação, digite o comando abaixo para verificar a versão do Selenium instalada:
 
     ```bash
-    python -c "import selenium; print(selenium.__version__)"
+    uv run python -c "import selenium; print(selenium.__version__)"
     ```
 
 Pronto! O Selenium foi instalado com sucesso no Windows.
@@ -53,14 +53,14 @@ Para esta atividade, utilizaremos o [FirefoxDriver](https://github.com/mozilla/g
 4. Se tudo estiver correto, você verá a versão do driver instalada. Agora vamos testar o Selenium com o Python:
 
     ```bash
-    python -c "from selenium import webdriver; print(webdriver.__version__)"
+    uv run python -c "from selenium import webdriver; print(webdriver.__version__)"
     ```
 5. Agora vamos ver o Selenium em ação com o uso de Python:
 
     ```bash
-    python -c "from selenium import webdriver; driver = webdriver.Firefox(); driver.get('https://www.google.com'); driver.quit()"
+    uv run python -c "from selenium import webdriver; driver = webdriver.Firefox(); driver.get('https://www.google.com'); driver.quit()"
     ```
-    Ou execute o código abaixo em um arquivo python:
+    Ou execute o código abaixo em um arquivo python com `uv run nome_do_arquivo.py`:
 
     ```python
     from selenium import webdriver

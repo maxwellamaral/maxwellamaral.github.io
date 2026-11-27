@@ -23,18 +23,27 @@ O Django é um framework de alto nível, que permite que você se concentre no d
 
 ## Instalação
 
-Realize os passos abaixo para instalar o Django no Windows:
+Realize os passos abaixo para instalar o Django no Windows utilizando o `uv`:
 
-Para instalar o Django, abra o Terminal do Windows ou o Prompt de Comando e digite o comando abaixo:
+1. Abra o Terminal do Windows ou o PowerShell na pasta onde deseja criar seu projeto e inicialize o projeto com o `uv`:
 
+```powershell
+uv init meu-projeto
+cd meu-projeto
 ```
-pip install django
+
+2. Adicione o Django como dependência do projeto (o `uv` criará automaticamente o ambiente virtual `.venv`, o `pyproject.toml` e o `uv.lock`):
+
+```powershell
+uv add django
 ```
 
-Após o término da instalação, digite o comando abaixo para verificar a versão do Django instalada:
+   > Caso esteja clonando um projeto já existente com `pyproject.toml` e `uv.lock`, execute apenas `uv sync`.
 
-```
-django-admin --version
+3. Após o término da instalação, digite o comando abaixo para verificar a versão do Django instalada dentro do ambiente do projeto:
+
+```powershell
+uv run django-admin --version
 ```
 
 Pronto! O Django foi instalado com sucesso no Windows.

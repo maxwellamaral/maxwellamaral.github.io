@@ -40,6 +40,28 @@ Realize os passos abaixo para instalar o Python no Windows:
 
 Pronto! O Python foi instalado com sucesso no Windows.
 
+## Instalando o `uv`
+
+Para gerenciar projetos, ambientes virtuais e pacotes Python de forma rápida e reproduzível (em substituição ao `pip` e `venv`), utilizaremos o [`uv`](https://docs.astral.sh/uv/).
+
+No PowerShell do Windows, execute:
+
+```powershell
+powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
+```
+
+Ou via `winget`:
+
+```powershell
+winget install --id=astral-sh.uv -e
+```
+
+Reinicie o terminal e verifique a instalação:
+
+```powershell
+uv --version
+```
+
 Agora você poderá seguir para a próxima aula.
 
 [Próxima aula](/lessons/softeng/intro/django/)
