@@ -10,7 +10,7 @@ Cria os arquivos com dados para os seguintes formatos de dados:
 - PostgreSQL
 
 Para executar o script, execute o seguinte comando no terminal:
-python gerarDados.py
+uv run gerarDados.py
 
 Criado por: Maxwell Anderson Ielpo do Amaral
 Data: 2019-10-01

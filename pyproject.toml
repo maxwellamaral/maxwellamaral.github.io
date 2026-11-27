@@ -1,0 +1,19 @@
+[project]
+name = "maxwellamaral-github-io"
+version = "0.1.0"
+description = "Material didático, especificações e exemplos de código em Engenharia de Software"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "faker>=18.3.1",
+    "faker-commerce>=1.0.3",
+    "jupyter>=1.0.0",
+    "selenium>=4.0.0",
+    "toml>=0.10.2",
+    "xlsxwriter>=3.0.9",
+]
+
+[dependency-groups]
+dev = [
+    "black>=23.1.0",
+]
