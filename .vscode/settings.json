@@ -1,4 +1,7 @@
 {
-    "python.formatting.provider": "black",
-    "cSpell.language": "en,pt-BR"
+  "python.formatting.provider": "black",
+  "cSpell.language": "en,pt-BR",
+  "python.testing.unittestArgs": ["-v", "-s", "./specs", "-p", "test_*.py"],
+  "python.testing.pytestEnabled": false,
+  "python.testing.unittestEnabled": true
 }
